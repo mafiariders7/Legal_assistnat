@@ -1,0 +1,8 @@
+#RUN inorder
+
+python -m venv myenv
+.\myenv\Scripts\activate
+
+pip3 install -r requirements.txt
+
+python -m app.ingestion.ingest --data-dir sample_data --index-dir faiss_index --embedding-model sentence-transformers/all-MiniLM-L6-v2

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+aiohttp
+httpx
+streamlit
+PyPDF2
+tqdm
+langchain-community
+faiss-cpu
